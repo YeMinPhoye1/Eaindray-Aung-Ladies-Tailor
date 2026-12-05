@@ -4,12 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#6B1D35" />
+  <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="အိန္ဒြေအောင်" />
   <title>အိန္ဒြေအောင် အမျိုးသမီးအပ်ချုပ်ဆိုင် | Eaindray Aung Ladies' Tailor</title>
 
+  <!-- Progressive Web App (PWA) Manifest & Real PNG App Icons -->
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/icon-180.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+
   <!-- Bespoke Boutique SVG Favicon -->
-  <link id="dynamic-favicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236B1D35'/%3E%3Cstop offset='100%25' stop-color='%234A1123'/%3E%3C/linearGradient%3E%3ClinearGradient id='gold' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23F3D999'/%3E%3Cstop offset='50%25' stop-color='%23D4A853'/%3E%3Cstop offset='100%25' stop-color='%23B07D2B'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='120' height='120' rx='28' fill='url(%23bg)'/%3E%3Cpath d='M60 12 L106 60 L60 108 L14 60 Z' fill='none' stroke='url(%23gold)' stroke-width='2.2' opacity='0.85'/%3E%3Ccircle cx='60' cy='60' r='40' fill='none' stroke='url(%23gold)' stroke-width='1.2' stroke-dasharray='3 4' opacity='0.65'/%3E%3Cpath d='M60 28 C52 42 46 52 50 64 C40 74 36 86 38 92 C48 96 72 96 82 92 C84 86 80 74 70 64 C74 52 68 42 60 28 Z' fill='url(%23gold)' opacity='0.22'/%3E%3Cpath d='M60 28 C53 42 48 53 53 63 C44 72 39 83 41 90 C51 93 69 93 79 90 C81 83 76 72 67 63 C72 53 67 42 60 28 Z' fill='none' stroke='url(%23gold)' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpath d='M30 82 C44 74 52 56 64 52 C74 49 84 56 92 44' fill='none' stroke='url(%23gold)' stroke-width='2.2' stroke-linecap='round'/%3E%3Cline x1='88' y1='26' x2='34' y2='86' stroke='url(%23gold)' stroke-width='2.8' stroke-linecap='round'/%3E%3Cellipse cx='85' cy='29' rx='2.2' ry='4.2' transform='rotate(42 85 29)' fill='%236B1D35' stroke='url(%23gold)' stroke-width='1.6'/%3E%3C/svg%3E" />
+  <link id="dynamic-favicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236B1D35'/%3E%3Cstop offset='100%25' stop-color='%234A1123'/%3E%3C/linearGradient%3E%3ClinearGradient id='gold' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23F3D999'/%3E%3Cstop offset='50%25' stop-color='%23D4A853'/%3E%3Cstop offset='100%25' stop-color='%23B07D2B'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='120' height='120' rx='28' fill='url(%23bg)'/%3E%3Cpath d='M60 12 L106 60 L60 108 L14 60 Z' fill='none' stroke='url(%23gold)' stroke-width='2.2' opacity='0.85'/%3E%3Ccircle cx='60' cy='60' r='40' fill='none' stroke='url(%23gold)' stroke-width='1.2' stroke-dasharray='3 4' opacity='0.65'/%3E%3Cpath d='M60 28 C52 42 46 52 50 64 C40 74 36 86 38 92 C48 96 72 96 82 92 C84 86 80 74 70 64 C74 52 68 42 60 28 Z' fill='url(%23gold)' opacity='0.22'/%3E%3Cpath d='M60 28 C53 42 48 53 53 63 C44 72 39 83 41 90 C51 93 69 93 79 90 C81 83 76 72 67 63 C72 53 67 42 60 28 Z' fill='none' stroke='url(%23gold)' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpath d='M30 82 C44 74 52 56 64 52 C74 49 84 56 92 44' fill='none' stroke='%23EBD39E' stroke-width='2.2' stroke-linecap='round'/%3E%3Cline x1='88' y1='26' x2='34' y2='86' stroke='url(%23gold)' stroke-width='2.8' stroke-linecap='round'/%3E%3Cellipse cx='85' cy='29' rx='2.2' ry='4.2' transform='rotate(42 85 29)' fill='%236B1D35' stroke='url(%23gold)' stroke-width='1.6'/%3E%3C/svg%3E" />
 
   <!-- Google Fonts: Noto Sans Myanmar & Playfair Display -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -127,6 +134,11 @@
     </div>
   </div>
 
+  <!-- ================= OFFLINE STATUS BANNER ================= -->
+  <div id="offline-banner" class="hidden bg-amber-900 text-amber-50 text-xs text-center py-2 px-4 font-medium sticky top-0 z-50">
+    ⚠️ အင်တာနက် ချိတ်ဆက်မှု ပြတ်တောက်နေပါသည် — သိမ်းထားသော အော်ဒါမှတ်တမ်းများကို ကြည့်ရှုနိုင်ပြီး ဖုန်း (09 792 662300) သို့ တိုက်ရိုက်ဆက်သွယ်နိုင်ပါသည်။
+  </div>
+
   <!-- ================= TOAST CONTAINER ================= -->
   <div id="toast-container" class="fixed bottom-5 right-5 z-[60] flex flex-col gap-2 pointer-events-none max-w-xs sm:max-w-sm"></div>
 
@@ -223,6 +235,9 @@
       <a href="#services-section" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-sm font-medium text-charcoal hover:bg-blush hover:text-burgundy">ဝန်ဆောင်မှုများ</a>
       <a href="#order-section" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-sm font-medium text-charcoal hover:bg-blush hover:text-burgundy">အော်ဒါတင်ရန်</a>
       <a href="#contact-section" onclick="closeMobileMenu()" class="block px-4 py-3 rounded-xl text-sm font-medium text-charcoal hover:bg-blush hover:text-burgundy">ဆိုင်လိပ်စာနှင့်ဖွင့်ချိန်</a>
+      <button type="button" id="pwa-install-mobile-btn" onclick="closeMobileMenu(); triggerPwaInstall();" class="hidden w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-white bg-burgundy hover:bg-burgundy-dark">
+        📲 ဖုန်းထဲ App အဖြစ် ထည့်သွင်းမည်
+      </button>
       <button type="button" onclick="closeMobileMenu(); openOwnerEntry();" class="w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-burgundy bg-burgundy-soft/70 hover:bg-burgundy-soft">
         🔒 ပိုင်ရှင်ဝင်ရန်
       </button>
@@ -246,6 +261,9 @@
             </div>
             <button type="button" id="enable-noti-btn" onclick="requestBrowserNotificationPermission()" class="hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-burgundy-soft text-burgundy border border-burgundy/20 hover:bg-burgundy hover:text-white transition-colors">
               <span>🔔 Noti ဖွင့်ထားမည်</span>
+            </button>
+            <button type="button" id="pwa-install-hero-btn" onclick="triggerPwaInstall()" class="hidden inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-burgundy text-champagne-light border border-champagne/60 hover:bg-burgundy-dark shadow-sm transition-colors">
+              <span>📲 App ထည့်သွင်းမည်</span>
             </button>
           </div>
 
@@ -1001,6 +1019,32 @@
     </div>
   </div>
 
+  <!-- ================= 6. IOS PWA INSTALL GUIDE MODAL ================= -->
+  <div id="ios-install-modal" class="modal-backdrop fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal/65 backdrop-blur-sm">
+    <div class="bg-white rounded-3xl max-w-sm w-full shadow-2xl border border-champagne-light/60 overflow-hidden">
+      <div class="p-5 border-b border-champagne-light/40 flex items-center justify-between bg-blush/50">
+        <h3 class="text-base sm:text-lg font-bold text-charcoal">iPhone / iPad တွင် App ထည့်သွင်းနည်း</h3>
+        <button type="button" onclick="closeModal('ios-install-modal')" aria-label="ပိတ်ရန်" class="p-2 rounded-xl bg-white text-muted hover:text-charcoal shadow-sm">✕</button>
+      </div>
+      <div class="p-5 space-y-3.5 text-sm text-charcoal">
+        <p class="text-xs text-muted leading-relaxed">Safari Browser မှ အောက်ပါအဆင့် (၂) ဆင့်အတိုင်း ပြုလုပ်ရုံဖြင့် Home Screen တွင် App အဖြစ် တန်းသုံးနိုင်ပါသည်-</p>
+        <div class="p-3 rounded-2xl bg-ivory border border-champagne-light/60 flex items-start gap-3">
+          <span class="w-6 h-6 rounded-full bg-burgundy text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">၁</span>
+          <p class="text-xs leading-relaxed">Safari အောက်ခြေရှိ <b>Share ခလုတ် (⬆️ လေးထောင့်နှင့် မြားပုံ)</b> ကို နှိပ်ပါ။</p>
+        </div>
+        <div class="p-3 rounded-2xl bg-ivory border border-champagne-light/60 flex items-start gap-3">
+          <span class="w-6 h-6 rounded-full bg-burgundy text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">၂</span>
+          <p class="text-xs leading-relaxed">အောက်သို့ဆွဲချပြီး <b>Add to Home Screen</b> → <b>Add</b> ကို နှိပ်လိုက်ပါ။</p>
+        </div>
+      </div>
+      <div class="p-4 border-t border-champagne-light/40 bg-ivory flex justify-end">
+        <button type="button" onclick="closeModal('ios-install-modal')" class="px-5 py-2 rounded-xl bg-charcoal hover:bg-black text-white text-xs font-semibold">
+          ပိတ်မည်
+        </button>
+      </div>
+    </div>
+  </div>
+
   <!-- ================= APPLICATION JAVASCRIPT (FIREBASE v11.6.1 MODULAR) ================= -->
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
@@ -1041,35 +1085,87 @@
     let activeNtfyTopic = localStorage.getItem(LS_NTFY_TOPIC) || '';
     let pendingDeleteId = null;
 
-    // 1. Dynamic Web App Manifest & Apple Touch Icon (using Bespoke SVG Logo)
-    function setupPwaManifestAndIcon() {
-      try {
-        const svgLogo = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#6B1D35"/><stop offset="100%" stop-color="#4D1224"/></linearGradient><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFF0C4"/><stop offset="50%" stop-color="#D4A853"/><stop offset="100%" stop-color="#A87C2A"/></linearGradient></defs><rect width="512" height="512" rx="112" fill="url(#bg)"/><path d="M256 48 L464 256 L256 464 L48 256 Z" fill="none" stroke="url(#g)" stroke-width="10"/><circle cx="256" cy="256" r="168" fill="none" stroke="url(#g)" stroke-width="5" stroke-dasharray="12 16" opacity="0.65"/><path d="M256 122 C226 176 204 222 224 272 C180 314 160 366 172 396 C214 414 298 414 340 396 C352 366 332 314 288 272 C308 222 286 176 256 122 Z" fill="url(#g)" opacity="0.22"/><path d="M256 122 C228 176 208 222 228 270 C188 310 168 358 178 390 C218 406 294 406 334 390 C344 358 324 310 284 270 C304 222 284 176 256 122 Z" fill="none" stroke="url(#g)" stroke-width="10" stroke-linejoin="round"/><path d="M124 348 C186 314 218 242 272 226 C320 212 362 244 402 184" fill="none" stroke="url(#g)" stroke-width="10" stroke-linecap="round"/><line x1="382" y1="108" x2="144" y2="372" stroke="url(#g)" stroke-width="12" stroke-linecap="round"/></svg>`;
-        const iconDataUrl = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgLogo);
+    // 1. Real PWA Setup (Service Worker, Install Prompt, iOS Guide, Offline Status)
+    let deferredInstallPrompt = null;
 
-        const appleIcon = document.createElement('link');
-        appleIcon.rel = 'apple-touch-icon';
-        appleIcon.href = iconDataUrl;
-        document.head.appendChild(appleIcon);
-
-        const manifest = {
-          name: 'အိန္ဒြေအောင် အမျိုးသမီးအပ်ချုပ်ဆိုင်',
-          short_name: 'အိန္ဒြေအောင်',
-          start_url: '.',
-          display: 'standalone',
-          background_color: '#FFFBF6',
-          theme_color: '#6B1D35',
-          icons: [{ src: iconDataUrl, sizes: '512x512', type: 'image/svg+xml', purpose: 'any maskable' }]
-        };
-        const blob = new Blob([JSON.stringify(manifest)], { type: 'application/json' });
-        const manifestLink = document.createElement('link');
-        manifestLink.rel = 'manifest';
-        manifestLink.href = URL.createObjectURL(blob);
-        document.head.appendChild(manifestLink);
-      } catch (e) {
-        console.warn('Manifest setup skipped:', e);
-      }
+    function isStandaloneApp() {
+      return window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
     }
+
+    function isIosSafari() {
+      const ua = window.navigator.userAgent.toLowerCase();
+      return /iphone|ipad|ipod/.test(ua) && !window.MSStream;
+    }
+
+    function showInstallButtons(show) {
+      ['pwa-install-hero-btn', 'pwa-install-mobile-btn'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        if (show) el.classList.remove('hidden');
+        else el.classList.add('hidden');
+      });
+    }
+
+    function setupPwa() {
+      // Register Service Worker
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').then((reg) => {
+            reg.update();
+          }).catch((err) => {
+            console.warn('Service Worker registration failed:', err);
+          });
+        });
+      }
+
+      // Listen for native Android / Desktop Chrome Install Prompt
+      window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault();
+        deferredInstallPrompt = e;
+        if (!isStandaloneApp()) showInstallButtons(true);
+      });
+
+      // Hide buttons once installed
+      window.addEventListener('appinstalled', () => {
+        deferredInstallPrompt = null;
+        showInstallButtons(false);
+        showToast('အိန္ဒြေအောင် App ကို ထည့်သွင်းပြီးပါပြီ');
+      });
+
+      // On iOS Safari (when not yet installed), show install button to open guidance modal
+      if (isIosSafari() && !isStandaloneApp()) {
+        showInstallButtons(true);
+      }
+
+      // Online / Offline indicator
+      const updateOfflineBanner = () => {
+        const banner = document.getElementById('offline-banner');
+        if (!banner) return;
+        if (navigator.onLine) banner.classList.add('hidden');
+        else banner.classList.remove('hidden');
+      };
+      window.addEventListener('online', () => {
+        updateOfflineBanner();
+        showToast('အင်တာနက် ပြန်လည်ချိတ်ဆက်ပြီးပါပြီ');
+      });
+      window.addEventListener('offline', updateOfflineBanner);
+      updateOfflineBanner();
+    }
+
+    window.triggerPwaInstall = async function () {
+      if (deferredInstallPrompt) {
+        deferredInstallPrompt.prompt();
+        const { outcome } = await deferredInstallPrompt.userChoice;
+        if (outcome === 'accepted') {
+          showInstallButtons(false);
+        }
+        deferredInstallPrompt = null;
+      } else if (isIosSafari()) {
+        openModal('ios-install-modal');
+      } else {
+        showToast('Browser Menu (⋮) မှ "Install app" သို့မဟုတ် "Add to Home screen" ကို နှိပ်၍ ထည့်သွင်းနိုင်ပါသည်');
+      }
+    };
 
     // 2. Initialize Firebase + Named Database ("eaindrayaungladiestailor")
     async function initFirebase() {
@@ -1898,7 +1994,7 @@
     });
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
-        ['confirmation-modal', 'orders-modal', 'noti-modal', 'owner-login-modal', 'owner-dashboard-modal'].forEach(window.closeModal);
+        ['confirmation-modal', 'orders-modal', 'noti-modal', 'owner-login-modal', 'owner-dashboard-modal', 'ios-install-modal'].forEach(window.closeModal);
       }
     });
 
@@ -1912,7 +2008,7 @@
     });
 
     // Boot
-    setupPwaManifestAndIcon();
+    setupPwa();
     updateMyanmarOpenStatus();
     setInterval(updateMyanmarOpenStatus, 60000);
     setDefaultDate();

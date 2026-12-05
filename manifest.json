@@ -1,0 +1,65 @@
+{
+  "id": "/",
+  "name": "အိန္ဒြေအောင် အမျိုးသမီးအပ်ချုပ်ဆိုင်",
+  "short_name": "အိန္ဒြေအောင်",
+  "description": "မြန်မာဝတ်စုံ၊ ရုံးဝတ်စုံ၊ ကျောင်းဝတ်စုံနှင့် ပါတီဂါဝန် အွန်လိုင်းအော်ဒါတင်ရန် App (သီလလမ်း၊ ရန်ကုန်)",
+  "lang": "my",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FFFBF6",
+  "theme_color": "#6B1D35",
+  "categories": [
+    "shopping",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "အော်ဒါတင်ရန်",
+      "short_name": "အော်ဒါတင်မည်",
+      "description": "ဝတ်စုံအော်ဒါအသစ် ချက်ချင်းတင်ရန်",
+      "url": "/#order-section",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "ဆိုင်လိပ်စာနှင့် ဖွင့်ချိန်",
+      "short_name": "လိပ်စာ",
+      "description": "သီလလမ်း၊ ရန်ကုန် • 09 792 662300",
+      "url": "/#contact-section",
+      "icons": [
+        {
+          "src": "/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
